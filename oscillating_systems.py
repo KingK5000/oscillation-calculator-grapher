@@ -6,11 +6,9 @@ A0 = 2 #as defined in the assignment
 #asking the user for inputs
 
 """
-
 frequency > 0
 0.1<a1<50
 minimum fractional intensity <1 and >0
-
 """
 
 f = float(input("What is the frequency of oscillations?\n"))
@@ -44,10 +42,10 @@ Calculates the amplitude at each peak, ie the max amplitude
 MaxA = []
 
 for time in np.arange (0, 10, T):
-    
+
     MaxA.append(amplitude(A0, a1, a2, time))
 
-        
+
 MaxA = np.array(MaxA)
 
 #Converting amplitues to fractional intensity
@@ -75,7 +73,7 @@ IDEAS
 -reject out of bound values
 -ask user if plot wants to be saved
 -run again clause
--animation of oscillation 
+-animation of oscillation
 -find the exact moment it goes under If min the final time
 
 -Plot showing entire oscillation, like in the example (Amplitude, intensity, against time, the amplitude without cosine[aka envolope])
